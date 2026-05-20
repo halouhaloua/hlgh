@@ -1,0 +1,15 @@
+numpy==2.3.3
+matplotlib==3.10.6
+shapely==2.1.1
+fastapi==0.116.1
+geopandas==1.1.1
+pyproj==3.7.2
+geographiclib==2.1
+pandas==2.3.2
+requests==2.32.5
+pydantic==2.11.7
+geopy==2.4.1
+SQLAlchemy==2.0.43
+scipy==1.16.2
+uvicorn==0.35.0
+gunicorn==23.0.0

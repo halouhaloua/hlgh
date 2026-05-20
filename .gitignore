@@ -1,0 +1,12 @@
+# Python-generated files
+__pycache__/
+
+.idea/
+
+docs/
+
+test/
+
+gis_data/
+
+.env/
